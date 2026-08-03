@@ -43,4 +43,4 @@ Two stub endpoints, no persistence:
 
 ## Stack
 
-Spring Boot 3.5.x, Java 21, Maven (via the Maven wrapper).
+Spring Boot 4.1.x, Java 21, Maven (via the Maven wrapper).
