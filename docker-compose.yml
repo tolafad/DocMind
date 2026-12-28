@@ -1,1 +1,11 @@
+# DocMind local infrastructure.
+#
+# Milestone 0 ships no containers on purpose — this file is a placeholder.
+# Services will be added incrementally, one per later milestone:
+#   - mongo       (Milestone 2: MongoDB persistence)
+#   - prometheus  (Milestone 3: observability)
+#   - grafana     (Milestone 3: observability)
+#   - zipkin      (Milestone 3: observability / tracing)
+#   - redis       (Milestone 4: Spring AI RAG caching/vector support)
+#   - kafka       (Milestone 5: async ingestion pipeline)
 services:
